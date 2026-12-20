@@ -71,7 +71,7 @@ As versões das bibliotecas utilizadas estão documentadas no notebook.
 
 O notebook contém os códigos, resultados, visualizações, interpretações, decisões de tratamento e conclusões do estudo.
 
-**Google Colab:** https://colab.research.google.com/github/jenifervolles/mvp-puc-rio-analise-de-dados-e-boas-praticas-jenifer-volles/blob/main/MVP_An%C3%A1lise_de_Dados_e_Boas_Pr%C3%A1ticas_Jenifer_Estefani_Volles.ipynb
+**Google Colab :** https://colab.research.google.com/drive/1tv4wDsbYPlBJwFPloU9kKo-lyXZPYZii?usp=sharing
 
 ## 7. Limitações do estudo
 
